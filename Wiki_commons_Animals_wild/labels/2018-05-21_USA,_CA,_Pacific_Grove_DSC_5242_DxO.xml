@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>2018-05-21_USA,_CA,_Pacific_Grove_DSC_5242_DxO.jpg</filename>
+	<path>/my-project-name/2018-05-21_USA,_CA,_Pacific_Grove_DSC_5242_DxO.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1275</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>690</xmin>
+			<ymin>300</ymin>
+			<xmax>1343</xmax>
+			<ymax>1211</ymax>
+		</bndbox>
+	</object>
+</annotation>

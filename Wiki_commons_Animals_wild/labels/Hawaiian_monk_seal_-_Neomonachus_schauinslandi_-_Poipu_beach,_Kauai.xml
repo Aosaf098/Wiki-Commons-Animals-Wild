@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Hawaiian_monk_seal_-_Neomonachus_schauinslandi_-_Poipu_beach,_Kauai.jpg</filename>
+	<path>/my-project-name/Hawaiian_monk_seal_-_Neomonachus_schauinslandi_-_Poipu_beach,_Kauai.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>365</xmin>
+			<ymin>386</ymin>
+			<xmax>1472</xmax>
+			<ymax>957</ymax>
+		</bndbox>
+	</object>
+</annotation>

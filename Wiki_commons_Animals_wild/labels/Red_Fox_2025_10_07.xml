@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Red_Fox_2025_10_07.jpg</filename>
+	<path>/my-project-name/Red_Fox_2025_10_07.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>5733</width>
+		<height>3822</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>386</xmin>
+			<ymin>854</ymin>
+			<xmax>3972</xmax>
+			<ymax>3088</ymax>
+		</bndbox>
+	</object>
+</annotation>

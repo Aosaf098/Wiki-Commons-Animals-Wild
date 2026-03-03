@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>A_hog_deer_(Axis_porcinus)_at_Kaziranga_National_Park,_Assam,_India_1_2.jpg</filename>
+	<path>/my-project-name/A_hog_deer_(Axis_porcinus)_at_Kaziranga_National_Park,_Assam,_India_1_2.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1354</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>315</xmin>
+			<ymin>195</ymin>
+			<xmax>590</xmax>
+			<ymax>693</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>A_wild_water_buffalo_(Bubalus_arnee)_at_Kaziranga_National_Park,_Assam,_India.jpg</filename>
+	<path>/my-project-name/A_wild_water_buffalo_(Bubalus_arnee)_at_Kaziranga_National_Park,_Assam,_India.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1280</width>
+		<height>992</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>347</xmin>
+			<ymin>169</ymin>
+			<xmax>1003</xmax>
+			<ymax>786</ymax>
+		</bndbox>
+	</object>
+</annotation>

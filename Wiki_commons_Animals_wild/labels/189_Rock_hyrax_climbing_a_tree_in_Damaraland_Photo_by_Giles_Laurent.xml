@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>189_Rock_hyrax_climbing_a_tree_in_Damaraland_Photo_by_Giles_Laurent.jpg</filename>
+	<path>/my-project-name/189_Rock_hyrax_climbing_a_tree_in_Damaraland_Photo_by_Giles_Laurent.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>289</xmin>
+			<ymin>150</ymin>
+			<xmax>1296</xmax>
+			<ymax>894</ymax>
+		</bndbox>
+	</object>
+</annotation>

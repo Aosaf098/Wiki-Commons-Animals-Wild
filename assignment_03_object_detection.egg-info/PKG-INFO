@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: assignment-03-object-detection
+Version: 0.1.0
+Summary: Comparison of One-stage and Two-stage detectors for thermal pedestrian detection
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: torch>=2.0.0
+Requires-Dist: torchvision>=0.15.0
+Requires-Dist: torchmetrics[detection]>=1.0.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: pillow>=9.5.0
+Requires-Dist: ipykernel>=6.20.0
+Requires-Dist: tqdm>=4.65.0

@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>African_bush_elephant_(Loxodonta_africana),_Masai_Mara.jpg</filename>
+	<path>/my-project-name/African_bush_elephant_(Loxodonta_africana),_Masai_Mara.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>191</xmin>
+			<ymin>280</ymin>
+			<xmax>1514</xmax>
+			<ymax>1062</ymax>
+		</bndbox>
+	</object>
+</annotation>

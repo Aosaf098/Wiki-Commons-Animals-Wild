@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Búfalo_cafre_(Syncerus_caffer),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_55.jpg</filename>
+	<path>/my-project-name/Búfalo_cafre_(Syncerus_caffer),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_55.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>423</xmin>
+			<ymin>276</ymin>
+			<xmax>1682</xmax>
+			<ymax>1151</ymax>
+		</bndbox>
+	</object>
+</annotation>

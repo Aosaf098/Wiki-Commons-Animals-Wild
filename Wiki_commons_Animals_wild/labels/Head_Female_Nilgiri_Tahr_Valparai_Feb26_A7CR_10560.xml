@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Head_Female_Nilgiri_Tahr_Valparai_Feb26_A7CR_10560.jpg</filename>
+	<path>/my-project-name/Head_Female_Nilgiri_Tahr_Valparai_Feb26_A7CR_10560.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>960</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>181</xmin>
+			<ymin>150</ymin>
+			<xmax>960</xmax>
+			<ymax>960</ymax>
+		</bndbox>
+	</object>
+</annotation>

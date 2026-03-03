@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Erfurt_-_Thüringer_Zoopark_-_Lemur_catta.jpg</filename>
+	<path>/my-project-name/Erfurt_-_Thüringer_Zoopark_-_Lemur_catta.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>936</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>123</xmin>
+			<ymin>113</ymin>
+			<xmax>815</xmax>
+			<ymax>816</ymax>
+		</bndbox>
+	</object>
+</annotation>

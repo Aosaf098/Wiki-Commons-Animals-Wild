@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Lesser-Whistling_duck_at_Keoladeo_national_park_(Dec,24)_01.jpg</filename>
+	<path>/my-project-name/Lesser-Whistling_duck_at_Keoladeo_national_park_(Dec,24)_01.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>960</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>380</xmin>
+			<ymin>365</ymin>
+			<xmax>639</xmax>
+			<ymax>560</ymax>
+		</bndbox>
+	</object>
+</annotation>

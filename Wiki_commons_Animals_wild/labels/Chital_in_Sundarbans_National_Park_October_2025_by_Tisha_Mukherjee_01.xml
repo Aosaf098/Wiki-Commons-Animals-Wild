@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Chital_in_Sundarbans_National_Park_October_2025_by_Tisha_Mukherjee_01.jpg</filename>
+	<path>/my-project-name/Chital_in_Sundarbans_National_Park_October_2025_by_Tisha_Mukherjee_01.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>648</xmin>
+			<ymin>175</ymin>
+			<xmax>1413</xmax>
+			<ymax>1280</ymax>
+		</bndbox>
+	</object>
+</annotation>

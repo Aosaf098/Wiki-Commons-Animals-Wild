@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>187_Bat-eared_fox_in_Otjozondjupa_Region_Photo_by_Giles_Laurent.jpg</filename>
+	<path>/my-project-name/187_Bat-eared_fox_in_Otjozondjupa_Region_Photo_by_Giles_Laurent.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>386</xmin>
+			<ymin>192</ymin>
+			<xmax>1343</xmax>
+			<ymax>1236</ymax>
+		</bndbox>
+	</object>
+</annotation>

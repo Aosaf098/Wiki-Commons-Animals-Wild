@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Long-tailed_macaque_(Macaca_fascicularis)_male_head_Angkor.jpg</filename>
+	<path>/my-project-name/Long-tailed_macaque_(Macaca_fascicularis)_male_head_Angkor.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>960</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>0</xmin>
+			<ymin>154</ymin>
+			<xmax>693</xmax>
+			<ymax>957</ymax>
+		</bndbox>
+	</object>
+</annotation>

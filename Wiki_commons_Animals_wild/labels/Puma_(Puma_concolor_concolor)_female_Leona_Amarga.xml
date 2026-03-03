@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Puma_(Puma_concolor_concolor)_female_Leona_Amarga.jpg</filename>
+	<path>/my-project-name/Puma_(Puma_concolor_concolor)_female_Leona_Amarga.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>598</xmin>
+			<ymin>352</ymin>
+			<xmax>1742</xmax>
+			<ymax>1052</ymax>
+		</bndbox>
+	</object>
+</annotation>

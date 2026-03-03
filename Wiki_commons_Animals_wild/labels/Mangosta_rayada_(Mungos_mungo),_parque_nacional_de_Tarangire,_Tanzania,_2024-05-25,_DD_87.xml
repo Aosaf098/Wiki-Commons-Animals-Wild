@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Mangosta_rayada_(Mungos_mungo),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_87.jpg</filename>
+	<path>/my-project-name/Mangosta_rayada_(Mungos_mungo),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_87.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1440</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>289</xmin>
+			<ymin>325</ymin>
+			<xmax>671</xmax>
+			<ymax>1440</ymax>
+		</bndbox>
+	</object>
+</annotation>

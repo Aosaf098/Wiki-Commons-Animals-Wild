@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>León_(Panthera_leo),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_20.jpg</filename>
+	<path>/my-project-name/León_(Panthera_leo),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_20.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>617</xmin>
+			<ymin>577</ymin>
+			<xmax>1055</xmax>
+			<ymax>868</ymax>
+		</bndbox>
+	</object>
+</annotation>

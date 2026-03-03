@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>114_Plains_zebra_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg</filename>
+	<path>/my-project-name/114_Plains_zebra_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>583</xmin>
+			<ymin>155</ymin>
+			<xmax>1317</xmax>
+			<ymax>1168</ymax>
+		</bndbox>
+	</object>
+</annotation>

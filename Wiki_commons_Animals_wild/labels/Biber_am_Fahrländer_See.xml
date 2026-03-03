@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Biber_am_Fahrländer_See.jpg</filename>
+	<path>/my-project-name/Biber_am_Fahrländer_See.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1277</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>873</xmin>
+			<ymin>255</ymin>
+			<xmax>1519</xmax>
+			<ymax>891</ymax>
+		</bndbox>
+	</object>
+</annotation>

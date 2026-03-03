@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>113_Cape_ground_squirrel_standing_from_a_hole_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg</filename>
+	<path>/my-project-name/113_Cape_ground_squirrel_standing_from_a_hole_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>650</xmin>
+			<ymin>242</ymin>
+			<xmax>1291</xmax>
+			<ymax>1072</ymax>
+		</bndbox>
+	</object>
+</annotation>

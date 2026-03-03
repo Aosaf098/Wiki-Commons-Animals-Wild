@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Jirafa_(Giraffa_camelopardalis),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_75.jpg</filename>
+	<path>/my-project-name/Jirafa_(Giraffa_camelopardalis),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_75.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>960</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>144</xmin>
+			<ymin>130</ymin>
+			<xmax>850</xmax>
+			<ymax>892</ymax>
+		</bndbox>
+	</object>
+</annotation>

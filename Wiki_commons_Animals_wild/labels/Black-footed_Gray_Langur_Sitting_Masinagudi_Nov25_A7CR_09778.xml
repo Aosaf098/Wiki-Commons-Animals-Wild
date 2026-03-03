@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Black-footed_Gray_Langur_Sitting_Masinagudi_Nov25_A7CR_09778.jpg</filename>
+	<path>/my-project-name/Black-footed_Gray_Langur_Sitting_Masinagudi_Nov25_A7CR_09778.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>250</width>
+		<height>187</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>62</xmin>
+			<ymin>32</ymin>
+			<xmax>166</xmax>
+			<ymax>179</ymax>
+		</bndbox>
+	</object>
+</annotation>

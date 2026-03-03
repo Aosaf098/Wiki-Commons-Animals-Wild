@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Papión_de_Anubis_(Papio_anubis),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_106.jpg</filename>
+	<path>/my-project-name/Papión_de_Anubis_(Papio_anubis),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_106.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1128</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>120</xmin>
+			<ymin>97</ymin>
+			<xmax>924</xmax>
+			<ymax>1111</ymax>
+		</bndbox>
+	</object>
+</annotation>

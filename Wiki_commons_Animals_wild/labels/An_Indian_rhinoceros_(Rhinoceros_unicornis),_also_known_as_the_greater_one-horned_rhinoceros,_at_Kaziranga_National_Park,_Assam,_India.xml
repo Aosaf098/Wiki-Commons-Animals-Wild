@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>An_Indian_rhinoceros_(Rhinoceros_unicornis),_also_known_as_the_greater_one-horned_rhinoceros,_at_Kaziranga_National_Park,_Assam,_India.jpg</filename>
+	<path>/my-project-name/An_Indian_rhinoceros_(Rhinoceros_unicornis),_also_known_as_the_greater_one-horned_rhinoceros,_at_Kaziranga_National_Park,_Assam,_India.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1275</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>480</xmin>
+			<ymin>337</ymin>
+			<xmax>1367</xmax>
+			<ymax>893</ymax>
+		</bndbox>
+	</object>
+</annotation>

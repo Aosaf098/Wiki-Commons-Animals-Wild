@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>166_White_rhinoceros_in_Otjozondjupa_Region_Photo_by_Giles_Laurent.jpg</filename>
+	<path>/my-project-name/166_White_rhinoceros_in_Otjozondjupa_Region_Photo_by_Giles_Laurent.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>197</xmin>
+			<ymin>296</ymin>
+			<xmax>1729</xmax>
+			<ymax>1012</ymax>
+		</bndbox>
+	</object>
+</annotation>

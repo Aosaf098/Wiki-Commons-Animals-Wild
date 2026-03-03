@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Common_treeshrew_in_Latpanchar_January_2024_by_Tisha_Mukherjee_01.jpg</filename>
+	<path>/my-project-name/Common_treeshrew_in_Latpanchar_January_2024_by_Tisha_Mukherjee_01.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>144</xmin>
+			<ymin>339</ymin>
+			<xmax>1311</xmax>
+			<ymax>1201</ymax>
+		</bndbox>
+	</object>
+</annotation>

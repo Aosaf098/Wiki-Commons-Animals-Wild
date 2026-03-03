@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Cheetah_(Acinonyx_jubatus),_Maasai_Mara.jpg</filename>
+	<path>/my-project-name/Cheetah_(Acinonyx_jubatus),_Maasai_Mara.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>659</xmin>
+			<ymin>284</ymin>
+			<xmax>1608</xmax>
+			<ymax>1136</ymax>
+		</bndbox>
+	</object>
+</annotation>

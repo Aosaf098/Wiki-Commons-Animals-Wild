@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>Serval_(Leptailurus_serval),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_02.jpg</filename>
+	<path>/my-project-name/Serval_(Leptailurus_serval),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_02.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1440</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>250</xmin>
+			<ymin>115</ymin>
+			<xmax>764</xmax>
+			<ymax>1291</ymax>
+		</bndbox>
+	</object>
+</annotation>

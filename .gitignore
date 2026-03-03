@@ -1,0 +1,41 @@
+# ==========================================
+# Virtual Environment (uv)
+# ==========================================
+.venv/
+env/
+venv/
+
+# ==========================================
+# Python & Jupyter Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ==========================================
+# VS Code Settings
+# ==========================================
+.vscode/
+
+# ==========================================
+# Project Specific (Heavy Files)
+# ==========================================
+# Ignore downloaded/extracted datasets to prevent bloated Git repositories
+Wiki_commons_Animals_wild/
+
+# Ignore saved PyTorch model weights (these .pth files are massive!)
+models/
+*.pth
+*.pt
+*.weights
+
+# Ignore final Moodle deliverables (PDFs)
+deliverables/
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+Thumbs.db

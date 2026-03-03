@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>South_American_grey_fox_(Lycalopex_griseus)_feeding_Santa_Cruz.jpg</filename>
+	<path>/my-project-name/South_American_grey_fox_(Lycalopex_griseus)_feeding_Santa_Cruz.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Animal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>613</xmin>
+			<ymin>396</ymin>
+			<xmax>1712</xmax>
+			<ymax>1070</ymax>
+		</bndbox>
+	</object>
+</annotation>
